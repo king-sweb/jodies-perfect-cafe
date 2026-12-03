@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Menu | Jodie&#x27;s Perfect Cafe</title>
+<meta name="description" content="Browse our selection of specialty coffees, soothing teas, and freshly baked pastries.">
+<meta name="keywords" content="cafe, coffee shop, pastries, specialty coffee, Jodie Perfect">
+<meta property="og:title" content="Menu | Jodie&#x27;s Perfect Cafe"><meta property="og:description" content="Browse our selection of specialty coffees, soothing teas, and freshly baked pastries."><meta property="og:type" content="website">
+<meta name="theme-color" content="#8b4513">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Organization", "name": "Jodie's Perfect Cafe", "description": "Welcome to Jodie's Perfect Cafe, offering specialty coffees, soothing teas, and handmade pastries in a warm, inviting modern space."}</script>
+</head>
+<body>
+<header class="top"><div class="wrap"><a class="logo" href="index.html"><img src="logo.svg" alt="Jodie&#x27;s Perfect Cafe" width="200" height="48"></a>
+<nav aria-label="Main"><button class="menu-btn" aria-expanded="false" aria-label="Menu">Menu</button><ul><li><a href="index.html">Home</a></li><li><a href="menu.html">Menu</a></li><li><a href="contact.html">About &amp; Contact</a></li><li><a href="index.html#contact">Contact</a></li></ul></nav></div></header>
+<main>
+<section class="hero" id="top"><div class="wrap"><h1>Our Menu</h1><p>Prepared with care using quality ingredients to brighten your day.</p><a class="btn" href="contact.html">Visit Us</a></div></section>
+<section id="shop"><div class="wrap"><h2>Coffees, Teas &amp; Pastries</h2><p>Something delicious for every craving.</p><div class="grid"><div class="card product"><img src="assets/img-7.webp" alt="Specialty Coffees" loading=lazy><h3>Specialty Coffees</h3><p>Rich espressos, smooth lattes, and pour-overs crafted by skilled baristas.</p><a class="btn small" href="#contact">Order</a></div><div class="card product"><img src="assets/img-8.webp" alt="Loose Leaf Teas" loading=lazy><h3>Loose Leaf Teas</h3><p>A soothing selection of black, green, and herbal teas.</p><a class="btn small" href="#contact">Order</a></div><div class="card product"><h3>Handmade Pastries</h3><p>Flaky croissants, muffins, and sweet treats baked fresh daily.</p><a class="btn small" href="#contact">Order</a></div></div></div></section>
+</main>
+<footer><div class="wrap"><span>© 2026 Jodie&#x27;s Perfect Cafe · <a href="credits.html">Photo credits</a></span><span></span></div></footer>
+<script>document.querySelector('.menu-btn')?.addEventListener('click',e=>{const n=document.querySelector('nav');n.classList.toggle('open');e.currentTarget.setAttribute('aria-expanded',n.classList.contains('open'))});</script>
+</body>
+</html>

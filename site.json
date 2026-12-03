@@ -1,0 +1,163 @@
+{
+ "kind": "business",
+ "name": "Jodie's Perfect Cafe",
+ "tagline": "Your warm neighborhood sanctuary for exceptional coffee and fresh pastries.",
+ "palette": {
+  "primary": "#8b4513",
+  "accent": "#d2b48c",
+  "background": "#fdfbf7",
+  "text": "#2c1d0c"
+ },
+ "font": "Inter",
+ "contact": {},
+ "seo": {
+  "title": "Jodie's Perfect Cafe | Coffee, Tea & Pastries",
+  "description": "Welcome to Jodie's Perfect Cafe, offering specialty coffees, soothing teas, and handmade pastries in a warm, inviting modern space.",
+  "keywords": [
+   "cafe",
+   "coffee shop",
+   "pastries",
+   "specialty coffee",
+   "Jodie Perfect"
+  ]
+ },
+ "pages": [
+  {
+   "slug": "index",
+   "title": "Home",
+   "description": "Welcome to Jodie's Perfect Cafe. Discover our cozy atmosphere, fresh coffee, and handmade pastries.",
+   "sections": [
+    {
+     "type": "hero",
+     "heading": "Welcome to Jodie's Perfect Cafe",
+     "text": "A warm, inviting modern cafe crafted for your daily escape. Enjoy artisanal drinks and fresh bakes in a comfortable space.",
+     "cta": {
+      "label": "Explore Our Menu",
+      "href": "menu.html"
+     },
+     "image_query": "cozy modern cafe interior",
+     "items": []
+    },
+    {
+     "type": "features",
+     "heading": "Why Visit Us",
+     "text": "Every detail at our cafe is designed to give you a moment of pure comfort.",
+     "items": [
+      {
+       "title": "Artisanal Coffee",
+       "text": "Expertly roasted beans brewed to absolute perfection.",
+       "image_query": "latte art coffee cup",
+       "image": "assets/img-2.webp"
+      },
+      {
+       "title": "Fresh Pastries",
+       "text": "Baked fresh every morning to pair with your favorite drink.",
+       "image_query": "fresh croissants and pastries",
+       "image": "assets/img-3.webp"
+      },
+      {
+       "title": "Warm Ambience",
+       "text": "A relaxing environment to catch up with friends or read a book.",
+       "image_query": "cozy cafe seating",
+       "image": "assets/img-4.webp"
+      }
+     ],
+     "cta": {
+      "label": "Meet Jodie",
+      "href": "contact.html"
+     },
+     "image_query": ""
+    },
+    {
+     "type": "gallery",
+     "heading": "Cafe Ambience",
+     "text": "Take a look inside our warm and welcoming space.",
+     "items": [],
+     "cta": {
+      "label": "View Menu",
+      "href": "menu.html"
+     },
+     "image_query": "warm cafe interior warm lighting",
+     "image": "assets/img-5.webp"
+    }
+   ]
+  },
+  {
+   "slug": "menu",
+   "title": "Menu",
+   "description": "Browse our selection of specialty coffees, soothing teas, and freshly baked pastries.",
+   "sections": [
+    {
+     "type": "hero",
+     "heading": "Our Menu",
+     "text": "Prepared with care using quality ingredients to brighten your day.",
+     "cta": {
+      "label": "Visit Us",
+      "href": "contact.html"
+     },
+     "image_query": "cafe counter with pastries and coffee machine",
+     "items": []
+    },
+    {
+     "type": "products",
+     "heading": "Coffees, Teas & Pastries",
+     "text": "Something delicious for every craving.",
+     "items": [
+      {
+       "title": "Specialty Coffees",
+       "text": "Rich espressos, smooth lattes, and pour-overs crafted by skilled baristas.",
+       "image_query": "pour over coffee process",
+       "image": "assets/img-7.webp"
+      },
+      {
+       "title": "Loose Leaf Teas",
+       "text": "A soothing selection of black, green, and herbal teas.",
+       "image_query": "teapot and tea cup",
+       "image": "assets/img-8.webp"
+      },
+      {
+       "title": "Handmade Pastries",
+       "text": "Flaky croissants, muffins, and sweet treats baked fresh daily.",
+       "image_query": "bakery display case pastries"
+      }
+     ],
+     "cta": {
+      "label": "Get in Touch",
+      "href": "contact.html"
+     },
+     "image_query": ""
+    }
+   ]
+  },
+  {
+   "slug": "contact",
+   "title": "About & Contact",
+   "description": "Learn more about Jodie Perfect and find out how to visit our cafe.",
+   "sections": [
+    {
+     "type": "about",
+     "heading": "About Jodie Perfect",
+     "text": "Founded by Jodie Perfect, our cafe was born out of a deep love for bringing people together over exceptional coffee and warm hospitality. Every recipe and corner of the cafe reflects a commitment to quality and comfort.",
+     "items": [],
+     "cta": {
+      "label": "View Menu",
+      "href": "menu.html"
+     },
+     "image_query": "smiling cafe owner"
+    },
+    {
+     "type": "contact",
+     "heading": "Visit Our Cafe",
+     "text": "We would love to welcome you in person. Stop by today for a cup of coffee and a fresh pastry.",
+     "items": [],
+     "cta": {
+      "label": "Home",
+      "href": "index.html"
+     },
+     "image_query": "cafe storefront exterior"
+    }
+   ]
+  }
+ ],
+ "posts": []
+}
